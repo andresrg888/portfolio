@@ -30,7 +30,7 @@ document.addEventListener("keydown", e => {
 
 // Keep links to the websites independent of the local screen previews.
 function card(p, index) {
-  const preview = p.screens?.[0][1] || (p.lessons && 'lesson-3.webp');
+  const preview = p.deck ? p.screens[2][1] : p.screens?.[0][1] || (p.lessons && 'lesson-3.webp');
   const mock = p.routes ? '<span class="routing-cover"><b>New inquiry</b><i></i><b>Sales</b><b>Service</b><b>Billing</b></span>' :
     '<img class="cover" src="'+media+p.cover+'" loading="'+(index<2?'eager':'lazy')+'" alt=""><span class="peek" aria-hidden="true"><span class="mini"><span class="dots"></span><img data-src="'+media+preview+'" alt=""></span></span>';
   return '<article class="case" data-id="'+p.id+'" data-category="'+p.category+'">'+
@@ -122,15 +122,27 @@ function renderViewer(){
   } else {
     const [name,src,note,live] = p.lessons ?
       [(after?"After":"Before")+" · "+p.lessons[step][0],"lesson-"+(2+step*2+Number(after))+".webp",p.lessons[step][1]] : screens[step];
-    const alt=p.title+" — "+name+" "+(p.lessons?"slide":device+" capture");
-    const title=p.lessons?"Ferryfold Dispatch · "+name:new URL(live||p.url).hostname;
-    const frameClass=p.lessons?"slide":device;
+    const alt=p.title+" — "+name+" "+(p.lessons||p.deck?"slide":device+" capture");
+    const title=p.deck?p.title+" · "+(step+1)+" / "+screens.length:p.lessons?"Ferryfold Dispatch · "+name:new URL(live||p.url).hostname;
+    const frameClass=p.lessons||p.deck?"slide":device;
     body='<div class="stage '+frameClass+'"><button type="button" class="frame" data-action="zoom" aria-label="Enlarge '+alt+'">'+
       '<span class="chrome"><span class="dots"></span>'+title+'<span class="plus" aria-hidden="true">+</span></span>'+
       '<img class="screen" src="'+media+src+'" alt="'+alt+'"></button></div>'+
       '<div class="caption" aria-live="polite"><p>'+note+'</p>'+(live?ext(live,"Open this page"):"")+'</div>';
+    if(step===p.marginStep) body+='<div class="profit-test"><label>Tableware margin <select id="margin">'+
+      [36,36.5,37,37.5,38].map(n=>'<option value="'+n+'"'+(n===37.5?' selected':'')+'>'+n+'%</option>').join('')+
+      '</select></label><output for="margin" aria-live="polite"></output></div>';
   }
   viewer.innerHTML='<div class="viewer-top"><strong>'+controlLabel+'</strong>'+tools+'</div>'+steps+body;
+  const margin=$("#margin",viewer);
+  if(margin){
+    margin.onchange=()=>{
+      const profit=Math.round(720000*Number(margin.value)/100);
+      const usd=n=>"$"+n.toLocaleString("en-US");
+      $("output",viewer).textContent=usd(profit)+" tableware gross profit. The store is "+usd(24000-(profit-252000))+" below budget.";
+    };
+    margin.onchange();
+  }
   if(was) $('[data-action="'+was[0]+'"][data-value="'+was[1]+'"]',viewer)?.focus({preventScroll:true});
 }
 area.onclick=e=>{
@@ -185,6 +197,7 @@ function handleHash(){
     showProject(selected);
   }else if(dialog.open)dialog.close();
   if(location.hash==="#data" && $("#data").hidden)filter("data");
+  if(location.hash==="#presentations"){filter("design");work.scrollIntoView()}
 }
 window.addEventListener("hashchange",handleHash);
 handleHash();
