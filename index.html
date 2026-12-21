@@ -1,115 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andres Rivas | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <meta name="description"
-        content="Portfolio of Andres Rivas, a Junior Data Analyst specializing in EDA, KPI dashboards, and business analysis.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Andrés Rivas — Web developer &amp; founder of Julul</title>
+  <meta name="description" content="Explore the websites, online stores and client workflows I build at Julul. Try the interfaces, compare design decisions and explore my data projects.">
+  <meta name="theme-color" content="#0b0b10">
+  <meta property="og:title" content="Andrés Rivas — Selected work">
+  <meta property="og:description" content="Websites, online stores, client portals and data projects.">
+  <meta property="og:image" content="https://andresrg888.github.io/portfolio/assets/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="Andrés Rivas, web developer and founder of Julul">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="assets/type/inter.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="cases.js" defer></script>
+  <script src="portfolio.js" defer></script>
 </head>
-
-<body>
-
-    <div class="container">
-        <header>
-            <h1>Andres Rivas</h1>
-            <p class="subtitle">Data Analyst (Junior)</p>
-            <p class="tagline">I build decision-ready analytics: EDA, KPI dashboards, and business cases.</p>
-        </header>
-
-        <section class="about-section">
-            <h2>About</h2>
-            <p class="about-text">
-                I’m building my first role in analytics. My focus is turning messy datasets into clear insights,
-                actionable recommendations, and stakeholder-friendly dashboards.
-            </p>
-        </section>
-
-        <section class="skills-section">
-            <h2>Skills</h2>
-            <div class="skills-container">
-                <span class="skill-chip">Python</span>
-                <span class="skill-chip">Pandas</span>
-                <span class="skill-chip">SQL</span>
-                <span class="skill-chip">Streamlit</span>
-                <span class="skill-chip">Data Visualization</span>
-                <span class="skill-chip">KPI Design</span>
-                <span class="skill-chip">Business Analysis</span>
-                <span class="skill-chip">Storytelling</span>
-            </div>
-        </section>
-
-        <main class="projects-section">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <article class="project-card">
-                    <h3>Olist Sales EDA</h3>
-                    <p>Exploratory Data Analysis of Brazilian e-commerce sales to identify growth opportunities and
-                        seasonal trends.</p>
-                    <div class="highlight">Uncovered key seasonal patterns and high-performing categories.</div>
-                    <div class="card-buttons">
-                        <a href="https://github.com/andresrg888/olist-sales-eda" class="btn btn-github"
-                            target="_blank">View GitHub</a>
-                    </div>
-                </article>
-
-                <!-- Project 2 -->
-                <article class="project-card">
-                    <h3>Olist KPI Dashboard</h3>
-                    <p>Interactive sales and performance dashboard designed for monitoring e-commerce growth and
-                        delivery efficiency.</p>
-                    <div class="highlight">Built with Streamlit for real-time data filtering.</div>
-                    <div class="card-buttons">
-                        <a href="https://github.com/andresrg888/olist-kpi-dashboard" class="btn btn-github"
-                            target="_blank">View GitHub</a>
-                        <a href="https://olist-kpi-dashboard-xgaf4r8t47axffxwx2zmxp.streamlit.app/" class="btn btn-demo"
-                            target="_blank">Live Demo</a>
-                    </div>
-                </article>
-
-                <!-- Project 3 -->
-                <article class="project-card">
-                    <h3>Olist Business Case</h3>
-                    <p>Analysis of customer satisfaction drivers to optimize review scores and logistic operations.</p>
-                    <div class="highlight">Proposed actionable strategies to improve customer experience and review
-                        scores.</div>
-                    <div class="card-buttons">
-                        <a href="https://github.com/andresrg888/olist-customer-satisfaction-business-case"
-                            class="btn btn-github" target="_blank">View GitHub</a>
-                    </div>
-                </article>
-
-                <!-- Project 4 -->
-                <article class="project-card">
-                    <h3>Telco Churn Analysis</h3>
-                    <p>Predictive analysis of customer attrition patterns to identify risk factors and improve
-                        retention.</p>
-                    <div class="highlight">Identified contract type and tenure as primary predictors.</div>
-                    <div class="card-buttons">
-                        <a href="https://github.com/andresrg888/project-04-telco-churn" class="btn btn-github"
-                            target="_blank">View GitHub</a>
-                    </div>
-                </article>
-
-            </div>
-        </main>
-
-        <footer>
-            <div class="social-links">
-                <a href="https://github.com/andresrg888" target="_blank">GitHub</a>
-                <a href="https://www.linkedin.com/in/andres-rivas-g/" target="_blank">LinkedIn</a>
-            </div>
-            <p style="margin-top: 20px; font-size: 0.875rem; color: #94a3b8;">&copy; 2026 Andres Rivas</p>
-        </footer>
+<body id="top">
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="nav dark">
+    <div class="wrap bar">
+      <a class="brand" href="https://julul.com/" target="_blank" rel="noopener"><img src="assets/julul.svg" width="650" height="128" alt="Julul studio"></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/andresrg888" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/andres-rivas-g/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="primary" href="https://julul.com/contact/">Get in touch <span aria-hidden="true">↗</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
     </div>
-
+  </header>
+  <main>
+    <section class="hero dark" aria-labelledby="name">
+      <div class="wrap hero-inner">
+        <img class="portrait" src="assets/andres-1180.webp" srcset="assets/andres-620.webp 620w, assets/andres-1180.webp 1180w" sizes="(max-width: 680px) 100vw, (max-width: 1400px) 49vw, 680px" alt="Andrés Rivas" width="1180" height="1180" fetchpriority="high">
+        <div class="intro">
+          <p class="eyebrow"><i></i> Web developer &amp; founder of Julul</p>
+          <h1 id="name">Andrés<br><span>Rivas.</span></h1>
+          <p class="bio">I build websites, online stores and client portals for small businesses.</p>
+        </div>
+        <a class="scroll" href="#work" aria-label="Explore selected work"><svg aria-hidden="true" viewBox="0 0 48 48" width="40" height="40"><path d="M24 5v36m-16-16 16 16 16-16" fill="none" stroke="currentColor" stroke-width="3.5"/></svg></a>
+      </div>
+    </section>
+    <section id="work" class="wrap" aria-labelledby="work-title">
+      <div class="work-top">
+        <h2 id="work-title">Selected work<span>.</span></h2>
+        <div class="filters" role="group" aria-label="Filter projects"></div>
+      </div>
+      <p id="results" class="sr" aria-live="polite"></p>
+      <div id="gallery"></div>
+      <noscript><p>View my <a href="https://julul.com/#work">web projects at Julul</a> or <a href="#data">explore my analytics work</a>.</p></noscript>
+      <section id="data" aria-labelledby="data-title">
+        <div class="data-head">
+          <h2 id="data-title">Data &amp; analytics<span>.</span></h2>
+          <p>I use Python, Pandas and SQL to investigate sales, delivery and customer retention. Explore the analysis or try the interactive dashboard.</p>
+        </div>
+        <div class="analysis">
+          <article>
+            <h3>Olist Sales EDA</h3>
+            <p>Which categories drive sales, and when does demand peak? I explored seasonal patterns across a Brazilian marketplace.</p>
+            <div><a href="https://github.com/andresrg888/olist-sales-eda" aria-label="View code for Olist Sales EDA">View code ↗</a></div>
+          </article>
+          <article>
+            <h3>Olist KPI Dashboard</h3>
+            <p>I built a Streamlit dashboard to explore sales and delivery performance. Change the filters to compare segments.<small>If the app is asleep, follow the prompt to wake it up.</small></p>
+            <div><a href="https://olist-kpi-dashboard-xgaf4r8t47axffxwx2zmxp.streamlit.app/">Live demo ↗</a><a href="https://github.com/andresrg888/olist-kpi-dashboard" aria-label="View code for Olist KPI Dashboard">View code ↗</a></div>
+          </article>
+          <article>
+            <h3>Olist Business Case</h3>
+            <p>What might explain a low review score? I examined customer satisfaction and proposed changes to the delivery process.</p>
+            <div><a href="https://github.com/andresrg888/olist-customer-satisfaction-business-case" aria-label="View code for Olist Business Case">View code ↗</a></div>
+          </article>
+          <article>
+            <h3>Telco Churn Analysis</h3>
+            <p>I examined how contract type and tenure relate to customer churn to help identify customers at risk of leaving.</p>
+            <div><a href="https://github.com/andresrg888/project-04-telco-churn" aria-label="View code for Telco Churn Analysis">View code ↗</a></div>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="dark" id="about">
+    <div class="wrap">
+      <div class="about">
+        <div><p class="eyebrow"><i></i> About me</p><h2>Work directly<br>with me<span>.</span></h2></div>
+        <div><p>I’m Andrés, the developer behind Julul. I work in English and Spanish. We start with a task your customers need to complete, test a working version together and walk through what your team will manage after launch.</p><a href="https://julul.com/contact/" class="primary">Tell me about your project <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="foot"><span>© 2026 Andrés Rivas</span><a href="https://julul.com/">Julul ↗</a><a href="https://github.com/andresrg888">GitHub ↗</a><a href="https://www.linkedin.com/in/andres-rivas-g/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+  <dialog id="project" aria-labelledby="project-name">
+    <div class="detail-bar"><span id="kind"></span><button class="close" type="button" autofocus>Close <span aria-hidden="true">×</span></button></div>
+    <div id="project-body"></div>
+  </dialog>
+  <dialog id="zoom" aria-label="Enlarged image"><button class="close" type="button" autofocus>Close <span aria-hidden="true">×</span></button><div class="pan"><img alt=""></div></dialog>
 </body>
-
 </html>
