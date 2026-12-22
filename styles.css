@@ -250,3 +250,13 @@ dialog::backdrop{background:rgb(0 0 0/.77)}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(hover:none){.peek{display:none}}
+
+[data-category=branding] .photo{aspect-ratio:5/4}
+[data-category=branding] .mini{width:84%;padding-top:0}
+[data-category=branding] .mini .dots{display:none}
+[data-category=branding] .mini img{max-height:none;margin:0}
+.brand-art .frame{max-width:min(59vh,670px)}
+.brand-art .screen{aspect-ratio:5/4;max-height:none}
+.brand-art .dots{visibility:hidden}
+@media(max-width:900px){.brand-art .frame{max-width:100%}}
+@media(max-width:520px){.brand-art .chrome{font-size:11px;grid-template-columns:1fr auto;gap:4px}.brand-art .dots{display:none}}

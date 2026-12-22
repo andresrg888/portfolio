@@ -1,7 +1,7 @@
 // Public project material only. Screens are [control label, file, description, optional live destination].
 const categories = {
   all: "All", websites: "Websites", commerce: "E-commerce",
-  portals: "CRM & portals", design: "Presentations", data: "Data & analytics"
+  portals: "CRM & portals", design: "Presentations", branding: "Branding", data: "Data & analytics"
 };
 
 const projects = [
@@ -469,5 +469,215 @@ const projects = [
         "The launch plan calls for a full-size label check and a thumbnail recognition test before printing."
       ]
     ]
+  },
+  {
+    "id": "brand-kerfstead",
+    "category": "branding",
+    "brand": true,
+    "title": "Kerfstead",
+    "service": "Branding · Architectural millwork",
+    "cover": "julul-brand-kerfstead-1.webp",
+    "question": "How can a homeowner check that the workshop ordered the finish they chose?",
+    "story": "I drew the K and the lettering, then designed a shop stamp and a set of finish tags. Two diagonal gaps echo the cut of a saw. A code such as W-02 pairs the wood sample with the same species and finish on the shop order.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-kerfstead-1.webp",
+        "The finish code connects a physical sample to a cabinet order. Workshop by Jean-Baptiste D. Wood detail by Clay Banks, via Unsplash."
+      ],
+      [
+        "Finish order",
+        "julul-brand-kerfstead-2.webp",
+        "The code W-02 links the sample to the exact wood and finish on the order."
+      ],
+      [
+        "Stamp",
+        "julul-brand-kerfstead-3.webp",
+        "The K works as a single ink impression on the back of a sample."
+      ],
+      [
+        "Sample tags",
+        "julul-brand-kerfstead-4.webp",
+        "Each tag keeps the species, finish and reference together."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-kerfstead-brand-manual.pdf",
+    "cta": "Brand manual (PDF)"
+  },
+  {
+    "id": "brand-peelweather",
+    "category": "branding",
+    "brand": true,
+    "title": "Peelweather",
+    "service": "Branding · Sparkling tea",
+    "cover": "julul-brand-peelweather-1.webp",
+    "question": "How can shoppers spot the same flavor on a shelf and in a small product photo?",
+    "story": "I drew the wordmark and flavor symbols, then applied them to three labels and a mixed six-pack. The lemon circle, grapefruit half circle and pear leaf sit below the flavor names. The same shapes repeat on the shelf and on the box.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-peelweather-1.webp",
+        "Three flavors share the same wordmark and their own fruit shapes. Concept imagery for a fictional tea range."
+      ],
+      [
+        "Flavor symbols",
+        "julul-brand-peelweather-2.webp",
+        "The circle, half circle and leaf still differ in one ink."
+      ],
+      [
+        "Six-pack",
+        "julul-brand-peelweather-3.webp",
+        "A shopper can check all three flavors and the count on the carton."
+      ],
+      [
+        "Shelf & store",
+        "julul-brand-peelweather-4.webp",
+        "A shelf strip and a product listing repeat the symbols from the cans."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-peelweather-brand-manual.pdf",
+    "cta": "Brand manual (PDF)"
+  },
+  {
+    "id": "brand-mvr",
+    "category": "branding",
+    "brand": true,
+    "title": "Marlowe, Vale & Reed",
+    "service": "Branding · Dental practice",
+    "cover": "julul-brand-mvr-1.webp",
+    "question": "Will a first-time visitor recognize the practice when they get to the fourth floor?",
+    "story": "I took the monogram from the concept website and designed the signs and appointment card around it. The directory spells out the name. The door plaque puts 402 first. The card repeats the floor and suite so visitors can check both on the way in.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-mvr-1.webp",
+        "The MVR monogram leads from the building entrance to the visit card. Portrait by Alexander Krivitskiy via Unsplash. Illustrative use only."
+      ],
+      [
+        "Signature",
+        "julul-brand-mvr-2.webp",
+        "The full name introduces the practice before the shorter mark takes over."
+      ],
+      [
+        "Wayfinding",
+        "julul-brand-mvr-3.webp",
+        "The directory and door repeat suite 402."
+      ],
+      [
+        "Visit card",
+        "julul-brand-mvr-4.webp",
+        "Floor, suite, date and time stay together on the card."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-mvr-brand-manual.pdf",
+    "cta": "Brand manual (PDF)"
+  },
+  {
+    "id": "brand-tallywake",
+    "category": "branding",
+    "brand": true,
+    "title": "Tallywake",
+    "service": "Branding · Wholesale software",
+    "cover": "julul-brand-tallywake-1.webp",
+    "question": "When a buyer prints an order, can the receiving team still tell who supplies the goods?",
+    "story": "I drew a T from stacked sheets and designed the app icon and both versions of the purchase order. The buyer stays on the left and the supplier on the right. Both layouts keep the same labels, reference and totals, even when the color is gone.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-tallywake-1.webp",
+        "The icon and the order use the same folded T. Fictional order. Quantities, prices and dates are illustrative."
+      ],
+      [
+        "App icon",
+        "julul-brand-tallywake-2.webp",
+        "The T keeps its diagonal cuts at three icon sizes."
+      ],
+      [
+        "Screen order",
+        "julul-brand-tallywake-3.webp",
+        "Two column labels separate the buyer from the supplier."
+      ],
+      [
+        "Print order",
+        "julul-brand-tallywake-4.webp",
+        "With the color removed, roles and totals stay in the same positions."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-tallywake-brand-identity.pdf",
+    "cta": "View case (PDF)"
+  },
+  {
+    "id": "brand-needle-yard-sessions",
+    "category": "branding",
+    "brand": true,
+    "title": "Needle Yard Sessions",
+    "service": "Branding · Live music",
+    "cover": "julul-brand-needle-yard-sessions-1.webp",
+    "question": "Three shows take place on consecutive Sundays. How can a guest check which one they booked?",
+    "story": "I built the identity around a record and adapted it for posters, tickets, table signs and a tote bag. Each date gets its own record shape. The star on the October 17 poster follows guests from the ticket stub to the listening table after the set.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-needle-yard-sessions-1.webp",
+        "Each concert has a different record shape. Concept series. The lineup, dates and sponsor are fictional."
+      ],
+      [
+        "October 3",
+        "julul-brand-needle-yard-sessions-2.webp",
+        "The October 3 ticket repeats the circle from the Dust Relay poster."
+      ],
+      [
+        "October 10",
+        "julul-brand-needle-yard-sessions-3.webp",
+        "The octagon pairs the Halfloom ticket with the October 10 show."
+      ],
+      [
+        "October 17",
+        "julul-brand-needle-yard-sessions-4.webp",
+        "A star marks the October 17 poster, ticket and listening table."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-needle-yard-sessions-brand-identity.pdf",
+    "cta": "View case (PDF)"
+  },
+  {
+    "id": "brand-brindlehop",
+    "category": "branding",
+    "brand": true,
+    "title": "Brindlehop",
+    "service": "Branding · Dog grooming",
+    "cover": "julul-brand-brindlehop-1.webp",
+    "question": "How can a dog owner ask for the same grooming service weeks after their last visit?",
+    "story": "I drew the dog for the sign and apron, then created three service icons for the menu and return cards. Each card pairs a check mark with an icon and a service name. The scissors identify the full groom on both the menu and the card a customer takes home.",
+    "screens": [
+      [
+        "Overview",
+        "julul-brand-brindlehop-1.webp",
+        "A dog mascot and three icons identify the shop and its services. The same three icons appear on the menu and the return card."
+      ],
+      [
+        "Shop sign",
+        "julul-brand-brindlehop-2.webp",
+        "The illustrated dog appears at the door and on the apron."
+      ],
+      [
+        "Service menu",
+        "julul-brand-brindlehop-3.webp",
+        "A tub, scissors and a paw sit beside their service names."
+      ],
+      [
+        "Return cards",
+        "julul-brand-brindlehop-4.webp",
+        "A check mark records the service for the next visit."
+      ]
+    ],
+    "label": "Explore the identity",
+    "url": "assets/branding/julul-brindlehop-brand-identity.pdf",
+    "cta": "View case (PDF)"
   }
 ];
