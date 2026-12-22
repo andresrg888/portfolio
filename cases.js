@@ -96,7 +96,7 @@ const projects = [
     id:"ferryfold",category:"design",title:"Ferryfold Dispatch",service:"PowerPoint · Supervisor training",
     cover:"lesson-1.webp",question:"How do I give feedback without assigning blame?",
     story:"I wrote and designed an editable PowerPoint workshop for supervisors. A missed pickup time becomes a four-step conversation, a comparison of two responses and a paired exercise. Compare the drafts with the teaching slides.",
-    label:"Choose a lesson",
+    label:"Choose a lesson",url:"assets/decks/Julul-Ferryfold-Dispatch-EN.pdf",cta:"View workshop (PDF)",
     lessons:[
       ["Process","A dense paragraph becomes four illustrated steps the supervisor can follow."],
       ["Dialogue","The courier’s reply stays the same so participants can compare the supervisor’s words."],
@@ -133,6 +133,341 @@ const projects = [
       ["Schedule","julul-ternwick-6.webp","The three-week proposal gives the owners a choice of two layouts before the studio prepares drawings for pricing."],
       ["Fee","julul-ternwick-7.webp","The illustrative $6,800 fee covers design only. The owners would pay half at kickoff and half at handoff."],
       ["Next step","julul-ternwick-8.webp","The last slide asks the owners to approve the fee and choose a date for a site visit with housekeeping."]
+    ]
+  },
+  {
+    "id": "daypatch",
+    "category": "design",
+    "title": "Daypatch",
+    "service": "PowerPoint · Investor pitch",
+    "cover": "julul-daypatch-1.webp",
+    "deck": true,
+    "question": "A repair visit falls through at 2 PM. What would an investor need to know before funding a scheduling tool?",
+    "story": "I wrote the pitch and built an editable calendar and pilot budget. Investors can follow one canceled visit and see what a 12-week trial with three teams would test.",
+    url:"assets/decks/Julul-Daypatch-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "The pitch",
+        "julul-daypatch-1.webp",
+        "A dispatcher has an hour to fill on a repair route. The pitch follows one proposed use of the waitlist."
+      ],
+      [
+        "Cancellation",
+        "julul-daypatch-2.webp",
+        "At 11:40 AM a customer asks to reschedule. The technician still has two nearby appointments."
+      ],
+      [
+        "Schedule",
+        "julul-daypatch-3.webp",
+        "Maya is home from 1 to 4 PM. Eli is only free after 3 PM. The calendar shows what changes if Maya accepts."
+      ],
+      [
+        "Confirmation",
+        "julul-daypatch-4.webp",
+        "Maya keeps her original Friday appointment until she agrees to the new time."
+      ],
+      [
+        "First teams",
+        "julul-daypatch-5.webp",
+        "The proposed pilot starts with three local repair teams that already use waitlists and have permission to text customers."
+      ],
+      [
+        "Pricing",
+        "julul-daypatch-6.webp",
+        "At a hypothetical $150 per team, three subscriptions bring in $450 a month. Direct support would cost $120 before other expenses."
+      ],
+      [
+        "Trial measures",
+        "julul-daypatch-7.webp",
+        "The pilot counts each opening once and tracks offers, acceptances and completed visits."
+      ],
+      [
+        "Budget",
+        "julul-daypatch-8.webp",
+        "The proposed $120,000 budget covers software, field support and evaluation over 12 weeks."
+      ]
+    ]
+  },
+  {
+    "id": "ridgehour-wholesale",
+    "category": "design",
+    "title": "Ridgehour Off Hours",
+    "service": "Canva · Wholesale collection",
+    "cover": "julul-ridgehour-1.webp",
+    "deck": true,
+    "question": "A buyer has space for six styles. Which sizes and quantities belong in the opening order?",
+    "story": "I adapted the concept store’s product catalog for a buyer meeting and built two editable tables in Canva. The copper shell keeps its name and color from the first look to the size breakdown. A sample order separates retail prices from the $1,220 wholesale subtotal.",
+    url:"assets/decks/Julul-Ridgehour-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "Off Hours",
+        "julul-ridgehour-1.webp",
+        "Off Hours introduces six styles for an independent store."
+      ],
+      [
+        "Opening look",
+        "julul-ridgehour-2.webp",
+        "The shell, tee and pants appear together with their size ranges and retail prices."
+      ],
+      [
+        "Sizes",
+        "julul-ridgehour-3.webp",
+        "The sample order includes six shells, twelve tees and six pairs of pants in five sizes."
+      ],
+      [
+        "Accessories",
+        "julul-ridgehour-4.webp",
+        "The cap, tote and bottle complete the range. Each accessory has its own color and retail price."
+      ],
+      [
+        "Displays",
+        "julul-ridgehour-5.webp",
+        "Compare a single clothing rail with a small table beside the register."
+      ],
+      [
+        "Order sheet",
+        "julul-ridgehour-6.webp",
+        "The wholesale sheet lists the quantities and unit costs. Six shells at $74 each add $444 to the order."
+      ],
+      [
+        "Subtotal",
+        "julul-ridgehour-7.webp",
+        "The illustrative order comes to $1,220 before shipping and tax. Stock and delivery still need confirmation."
+      ]
+    ]
+  },
+  {
+    "id": "seatbeam",
+    "category": "design",
+    "title": "Seatbeam",
+    "service": "PowerPoint · Technical sales pitch",
+    "cover": "julul-seatbeam-1.webp",
+    "deck": true,
+    "question": "Can someone joining remotely see the last speaker at a table for fourteen?",
+    "story": "I drew both room plans to scale and designed a comparison for a sales engineer to use on site. Two illustrative views show what a second camera might change. The buyer can compare cabling, controls and the tests to run before asking for a quote.",
+    url:"assets/decks/Julul-Seatbeam-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "Camera trial",
+        "julul-seatbeam-1.webp",
+        "A proposed camera trial compares two meeting rooms. All views are illustrative."
+      ],
+      [
+        "Room plans",
+        "julul-seatbeam-2.webp",
+        "The last seats sit 10 and 22 feet from the front camera in these sample plans. Both rooms use the same scale."
+      ],
+      [
+        "Six seats",
+        "julul-seatbeam-3.webp",
+        "Fill all six seats. Can a remote viewer see the nearest faces and identify the speaker at the far end?"
+      ],
+      [
+        "Fourteen seats",
+        "julul-seatbeam-4.webp",
+        "The front camera shows the group. A second camera could show the last pair more closely."
+      ],
+      [
+        "Installation",
+        "julul-seatbeam-5.webp",
+        "The second setup needs a cable route and a host who can switch views during a call."
+      ],
+      [
+        "Trial checklist",
+        "julul-seatbeam-6.webp",
+        "Facilities, the remote reviewer and the host each have a test to complete before buying."
+      ]
+    ]
+  },
+  {
+    "id": "needle-yard-sessions",
+    "category": "design",
+    "title": "Needle Yard Sessions",
+    "service": "Canva · Sponsorship proposal",
+    "cover": "julul-needle-1.webp",
+    "deck": true,
+    "question": "What does a local record shop get for sponsoring one concert or all three?",
+    "story": "I wrote and designed a sponsorship pitch for a fictional concert series. A record shop can see where its name would appear and compare the cost of sponsoring one Sunday or all three.",
+    url:"assets/decks/Julul-Needle-Yard-Sessions-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "The series",
+        "julul-needle-1.webp",
+        "A proposal for three Sunday sessions in October at a local record shop."
+      ],
+      [
+        "Audience",
+        "julul-needle-2.webp",
+        "The program pairs a courtyard concert with a listening session inside the shop."
+      ],
+      [
+        "Guest experience",
+        "julul-needle-3.webp",
+        "The guest sees the shop’s name in the booking email, at check-in and during the listening session."
+      ],
+      [
+        "Placements",
+        "julul-needle-4.webp",
+        "One sponsor credit appears on the poster, ticket and listening table."
+      ],
+      [
+        "Fees",
+        "julul-needle-5.webp",
+        "At the proposed rates, one date costs $900 and the series costs $2,400. Neither option includes paid media or category exclusivity."
+      ],
+      [
+        "Dates",
+        "julul-needle-6.webp",
+        "A September approval schedule gives the shop time to review artwork before the three proposed October dates."
+      ]
+    ]
+  },
+  {
+    "id": "stillport-studio",
+    "category": "design",
+    "title": "Stillport Studio",
+    "service": "PowerPoint · Client onboarding",
+    "cover": "julul-stillport-1.webp",
+    "deck": true,
+    "question": "When the store says a photo feels off, how does the photographer know what to change?",
+    "story": "I wrote a client guide and designed a shot list, a proof comparison and a first-week checklist. The same lilac pitcher appears throughout. The reviewer can pick a crop and ask for the whole handle to stay visible, with space under the base.",
+    url:"assets/decks/Julul-Stillport-Studio-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "Client guide",
+        "julul-stillport-1.webp",
+        "The client guide follows one ceramic pitcher from shipment to approval."
+      ],
+      [
+        "Approvals",
+        "julul-stillport-2.webp",
+        "One store reviewer collects comments and makes the final choice."
+      ],
+      [
+        "Shot list",
+        "julul-stillport-3.webp",
+        "Three views show the handle, the finish on the rim and the size of the pitcher beside a cup."
+      ],
+      [
+        "References",
+        "julul-stillport-4.webp",
+        "The example project folder pairs a daylight reference with a note about the required crop."
+      ],
+      [
+        "Crop review",
+        "julul-stillport-5.webp",
+        "“Keep the whole handle and leave a little room under the base” tells the photographer exactly what to adjust."
+      ],
+      [
+        "Week one",
+        "julul-stillport-6.webp",
+        "The checklist gives the coordinator, producer, photographer and reviewer a task for each day."
+      ]
+    ]
+  },
+  {
+    "id": "parcelgrove",
+    "category": "design",
+    "title": "Parcelgrove",
+    "service": "PowerPoint · Operations planning",
+    "cover": "julul-parcelgrove-1.webp",
+    "deck": true,
+    "question": "Friday’s forecast exceeds packing capacity by 60 orders. Can the team move them or should it add hours?",
+    "story": "I built an editable chart and a comparison of two staffing options. Try a second forecast of 560 orders. All figures are simulated.",
+    url:"assets/decks/Julul-Parcelgrove-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "Shift plan",
+        "julul-parcelgrove-1.webp",
+        "The packing lead needs a staffing plan before Friday pickup. All volumes and costs are simulated."
+      ],
+      [
+        "Forecast",
+        "julul-parcelgrove-2.webp",
+        "Thursday has space for 60 orders. Friday has 60 more orders than the team can pack."
+      ],
+      [
+        "Early packing",
+        "julul-parcelgrove-3.webp",
+        "Move 60 confirmed orders to Thursday and both shifts would pack 480 orders. Friday pickup stays in place."
+      ],
+      [
+        "Extra hours",
+        "julul-parcelgrove-4.webp",
+        "Three extra hours at 20 orders per hour would cover the same gap at an estimated cost of $90."
+      ],
+      [
+        "560 orders",
+        "julul-parcelgrove-5.webp",
+        "If Friday reaches 560 orders, either plan leaves 20 orders open. At the assumed rate, that means one more hour."
+      ],
+      [
+        "Decision",
+        "julul-parcelgrove-6.webp",
+        "The manager checks which orders can move on Wednesday and checks the forecast again on Friday."
+      ]
+    ]
+  },
+  {
+    "id": "peelweather",
+    "category": "design",
+    "title": "Peelweather",
+    "service": "Canva · Brand launch",
+    "cover": "julul-peelweather-1.webp",
+    "deck": true,
+    "question": "Can a shopper recognize the same sparkling tea through a cooler door and in a small product photo?",
+    "story": "I developed two campaign ideas and designed the comparison, shelf example and mobile product view. Each flavor has a name, a shape and a fruit. The team can compare the lemon can in both settings before it tests a full-size printed label.",
+    url:"assets/decks/Julul-Peelweather-EN.pdf",
+    "cta": "View presentation (PDF)",
+    "label": "Explore the slides",
+    "screens": [
+      [
+        "Tea range",
+        "julul-peelweather-1.webp",
+        "Three cans introduce lemon, grapefruit and pear sparkling teas."
+      ],
+      [
+        "Lunch break",
+        "julul-peelweather-2.webp",
+        "A shopper picking up lunch needs to recognize a flavor through a cooler door and on a small screen."
+      ],
+      [
+        "Two concepts",
+        "julul-peelweather-3.webp",
+        "One direction leads with fruit. The other shows the drink alongside lunch."
+      ],
+      [
+        "Flavor cues",
+        "julul-peelweather-4.webp",
+        "The proposal pairs a written flavor name with a gold circle, coral half circle or green leaf."
+      ],
+      [
+        "At the shelf",
+        "julul-peelweather-5.webp",
+        "The flavor name sits above the shelf edge. A matching gold circle connects the can to its shelf label."
+      ],
+      [
+        "On a phone",
+        "julul-peelweather-6.webp",
+        "The listing shows the whole can. The campaign image brings the lemon closer while keeping the identifying shape visible."
+      ],
+      [
+        "Print test",
+        "julul-peelweather-7.webp",
+        "The launch plan calls for a full-size label check and a thumbnail recognition test before printing."
+      ]
     ]
   }
 ];

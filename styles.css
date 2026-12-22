@@ -62,7 +62,8 @@ h2{font-size:clamp(48px,4.85vw,78px);margin-left:-.04em}
 [data-id=ferryfold] .cover{object-fit:contain;background:#10213f}
 [data-id=orlune-home] .cover,[data-id=ternwick-house] .cover{object-fit:contain;background:#e4dfd7}
 [data-id=ternwick-house] .cover{background:#142e34}
-[data-id=ternwick-house] .photo,[data-id=orlune-home] .photo{aspect-ratio:16/9}
+[data-category="design"] .photo{aspect-ratio:16/9}
+[data-category="design"] .cover{object-fit:contain}
 .profit-test{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;font-size:15px}
 .profit-test label{display:flex;gap:12px;align-items:center;font-weight:650}
 .profit-test select{font:inherit;font-size:16px;padding:10px 12px;min-height:44px;background:var(--sun);border:0;border-radius:4px;color:var(--ink)}

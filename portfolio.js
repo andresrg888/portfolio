@@ -59,7 +59,7 @@ filters.onclick=e=>{
   const b=e.target.closest("[data-filter]");
   if(!b)return;
   filter(b.dataset.filter);
-  history.replaceState(null,"","#work");
+  history.replaceState(null,"",b.dataset.filter==="design"?"#presentations":"#work");
 };
 filter("all");
 
@@ -134,6 +134,18 @@ function renderViewer(){
       '</select></label><output for="margin" aria-live="polite"></output></div>';
   }
   viewer.innerHTML='<div class="viewer-top"><strong>'+controlLabel+'</strong>'+tools+'</div>'+steps+body;
+  if(p.deck || p.lessons){
+    const tabs=$$('[data-action="step"]',viewer);
+    const group=tabs[0].parentElement;
+    group.setAttribute("aria-keyshortcuts","ArrowLeft ArrowRight");
+    group.onkeydown=e=>{
+      if(!["ArrowLeft","ArrowRight"].includes(e.key)||e.altKey||e.metaKey||e.ctrlKey)return;
+      e.preventDefault();
+      step=(step+tabs.length+(e.key==="ArrowLeft"?-1:1))%tabs.length;
+      renderViewer();
+      $('[data-action="step"][aria-pressed="true"]',viewer).focus({preventScroll:true});
+    };
+  }
   const margin=$("#margin",viewer);
   if(margin){
     margin.onchange=()=>{
