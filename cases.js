@@ -1,7 +1,7 @@
 // Public project material only. Screens are [control label, file, description, optional live destination].
 const categories = {
   all: "All", websites: "Websites", commerce: "E-commerce",
-  portals: "CRM & portals", design: "Presentations", branding: "Branding", data: "Data & analytics"
+  portals: "CRM & portals", data: "Data & analytics"
 };
 
 const projects = [
@@ -79,6 +79,16 @@ const projects = [
       ["Compare","wrenvale-finishes-comparison.jpg","A sliding divider on the project page reveals how the vanity changes storage and floor space.","https://wrenvale.julul.com/laurel-bend/"],
       ["Plan","wrenvale-project-planner-palette.jpg","The planner asks about finishes, budget and timing before a consultation.","https://wrenvale.julul.com/laurel-bend/"],
       ["Home","wrenvale-homepage.jpg","The opening photograph leads into the studio’s residential work."]
+    ]
+  },
+  {
+    id:"mvr",category:"websites",title:"Marlowe, Vale & Reed",service:"WordPress · Visit planner",
+    cover:"mvr-practice.jpg",question:"What should I ask at my first visit?",
+    story:"I built a planner for a fictional dental practice. A visitor can save a question while reading a story, add a topic and bring the list to a first appointment. The list stays on the visitor’s device.",
+    url:"https://mvrsmiles.julul.com/",label:"Plan a first visit",
+    screens:[
+      ["Practice","mvr-practice.jpg","The homepage introduces the practice and leads visitors to the stories.","https://mvrsmiles.julul.com/"],
+      ["Visit planner","mvr-planner.jpg","Readers can collect questions about timing, treatment options and maintenance.","https://mvrsmiles.julul.com/stories/"]
     ]
   },
   {

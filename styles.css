@@ -92,6 +92,11 @@ h2{font-size:clamp(48px,4.85vw,78px);margin-left:-.04em}
 .data-head p,.analysis p{color:var(--grey);max-width:57ch}
 .data-head p{font-size:clamp(17px,1.35vw,20px)}
 .analysis{border-top:1.5px solid var(--ink)}
+.design-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:clamp(48px,6vw,92px);padding-block:22px;border-block:1px solid var(--line)}
+.design-links strong{margin-right:auto;font-size:clamp(22px,2.2vw,32px);letter-spacing:-.045em}
+.design-links strong span{color:#f2ac00}
+.design-links a:target{background:var(--sun);text-decoration:none;box-shadow:0 0 0 5px var(--sun)}
+@media(max-width:740px){.design-links strong{width:100%}.design-links{font-size:14px;column-gap:18px}}
 .analysis article{grid-template-columns:1fr 1.3fr .67fr;padding:30px 0;border-bottom:1px solid var(--line)}
 .analysis h3{font-size:clamp(25px,2.05vw,34px);letter-spacing:-.05em;line-height:1.12}
 .analysis article div{display:flex;justify-content:flex-end;gap:10px 22px;flex-wrap:wrap}
@@ -100,7 +105,8 @@ h2{font-size:clamp(48px,4.85vw,78px);margin-left:-.04em}
 .about{padding:clamp(64px,7vw,120px) 0}
 .about .eyebrow{margin-bottom:24px}
 .about p:not(.eyebrow){font-size:clamp(18px,1.6vw,26px);line-height:1.42;color:#e3e3e3;max-width:48ch;margin-bottom:28px}
-.foot{gap:30px;padding:30px 0 36px;border-top:1px solid #ffffff35;font-size:15px}
+.foot{flex-wrap:wrap;gap:16px 30px;padding:30px 0 36px;border-top:1px solid #ffffff35;font-size:15px}
+.foot a,.bar nav a{white-space:nowrap}
 .foot span{margin-right:auto}
 html:has(dialog[open]){overflow:hidden}
 dialog{padding:0;border:0;color:var(--ink);background:var(--paper);width:min(1420px,94vw);max-width:none;max-height:92dvh;border-radius:12px;overscroll-behavior:contain}
@@ -180,7 +186,7 @@ dialog::backdrop{background:rgb(0 0 0/.77)}
   .data-head h2{font-size:43px}
   .cover{font-size:14px}
 }
-@media(max-width:740px){
+@media(max-width:900px){
   .bar{height:70px;gap:17px}
   .bar nav{display:none;position:absolute;top:calc(100% - 1px);background:var(--ink);left:0;width:100%;padding:18px var(--pad) 28px;font-size:22px;border-bottom:1px solid #888}
   .bar:has(.menu[aria-expanded=true]) nav{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
@@ -188,6 +194,9 @@ dialog::backdrop{background:rgb(0 0 0/.77)}
   .menu i{width:25px;height:2px;background:#fff}
   .menu[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
   .menu[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .foot{column-gap:18px;font-size:14px}
+}
+@media(max-width:740px){
   .hero-inner{min-height:392px}
   .bio{font-size:16px}
   .filters{gap:3px 20px}

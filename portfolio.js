@@ -39,7 +39,9 @@ function card(p, index) {
     '<span class="meta"><span>'+kind(p)+'</span><span class="break"> / </span>'+p.service+'</span>'+
     '<span class="case-title">'+p.title+'<span class="launch" aria-hidden="true">↗</span></span></button></article>';
 }
-$("#gallery").innerHTML = projects.map(card).join("");
+// Existing design bookmarks still open the original viewer, without loading those cards on the homepage.
+const interactiveProjects = projects.filter(p=>Object.hasOwn(categories,p.category));
+$("#gallery").innerHTML = interactiveProjects.map(card).join("");
 filters.innerHTML = Object.entries(categories).map(([key,label]) =>
   '<button type="button" data-filter="'+key+'" aria-pressed="'+(key==="all")+'">'+label+'</button>').join("");
 
@@ -59,7 +61,7 @@ filters.onclick=e=>{
   const b=e.target.closest("[data-filter]");
   if(!b)return;
   filter(b.dataset.filter);
-  history.replaceState(null,"",b.dataset.filter==="design"?"#presentations":b.dataset.filter==="branding"?"#branding":"#work");
+  history.replaceState(null,"","#work");
 };
 filter("all");
 
@@ -184,7 +186,9 @@ function closeProject(){
   else {
     history.replaceState(null,"",returnHash||"#work");
     dialog.close();
-    work.scrollIntoView();
+    if(returnHash==="#branding" || returnHash==="#presentations"){
+      $(returnHash).scrollIntoView({block:"center"});
+    }else work.scrollIntoView();
   }
 }
 $(".close",dialog).onclick=closeProject;
@@ -205,12 +209,17 @@ function handleHash(){
   if(zoom.open) zoom.close();
   if(selected){
     trigger=$('[data-id="'+selected.id+'"] button');
-    if(trigger.closest("article").hidden) filter("all");
+    if(trigger?.closest("article").hidden) filter("all");
+    if(!trigger){
+      returnHash=selected.category==="branding"?"#branding":"#presentations";
+      trigger=$(returnHash);
+    }
     showProject(selected);
   }else if(dialog.open)dialog.close();
   if(location.hash==="#data" && $("#data").hidden)filter("data");
-  if(location.hash==="#branding"){filter("branding");work.scrollIntoView()}
-  if(location.hash==="#presentations"){filter("design");work.scrollIntoView()}
+  if(location.hash==="#branding" || location.hash==="#presentations"){
+    $(location.hash).scrollIntoView({block:"center"});
+  }
 }
 window.addEventListener("hashchange",handleHash);
 handleHash();
